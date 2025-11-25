@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Text:wght@200..700&display=swap');
+
+body{
+    font-family: "Stack Sans Text", sans-serif;
+    font-weight: 200;
+    --colorlambia: darkblue;
+}
+
+a,h1,h2,h3,h5{
+    font-family: "Roboto", sans-serif;
+}
+
+.btn-secondary{
+    background-color: var(--colorlambia);
+}
+
+.nav-link {
+    font-weight: 400;
+    font-size: 1.2rem;
+}
+
+p{
+    font-size: 1.2em;
+}
+
+#Descripcion p{
+    font-weight: 300;
+}
+
+#Lambia{
+    font-style: italic;
+}
+
+footer{
+    color: darkblue;
+}
